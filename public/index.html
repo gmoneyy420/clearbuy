@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClearBuy — Independent Buying Verdict Card</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="site-header">
+      <h1>ClearBuy</h1>
+      <p class="tagline">Paste a product link or name. See recent, independent opinions about the exact version.</p>
+    </header>
+
+    <section class="search-section" aria-label="Product check form">
+      <form id="verdict-form" novalidate>
+        <div class="field">
+          <label for="query-input">Product link or name</label>
+          <input
+            id="query-input"
+            name="query"
+            type="text"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            placeholder="e.g. SoundPeak WaveBuds 8 Lite or https://…"
+            required
+          />
+          <p id="inline-error" class="inline-error" role="alert" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="variant-input">Version / size / color (optional)</label>
+          <input
+            id="variant-input"
+            name="variant_hint"
+            type="text"
+            autocomplete="off"
+            placeholder="e.g. 8 Lite, 256GB, Midnight Black"
+            maxlength="100"
+          />
+        </div>
+
+        <button id="submit-btn" type="submit" class="primary-btn">Check this product</button>
+      </form>
+
+      <div id="progress-box" class="progress-box" role="status" aria-live="polite" hidden>
+        <span id="progress-step">Identifying product…</span>
+        <span id="progress-elapsed" class="elapsed">0.0s</span>
+      </div>
+    </section>
+
+    <section id="error-section" class="error-card" role="alert" hidden>
+      <p id="error-message" class="error-message"></p>
+      <button id="retry-btn" type="button" class="secondary-btn">Try again</button>
+    </section>
+
+    <article id="verdict-card" class="verdict-card" aria-live="polite" hidden></article>
+
+    <footer class="site-footer">
+      <p class="independence-line">No account. No tracking. No affiliate links.</p>
+      <details class="privacy-details">
+        <summary class="tap-target">Privacy note</summary>
+        <p class="privacy-copy">
+          ClearBuy sets no cookies, stores nothing in your browser, loads no third-party scripts or fonts,
+          and never logs your search text, IP address, or browser user agent. Affiliate and tracking parameters
+          are stripped before any lookup.
+        </p>
+      </details>
+    </footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

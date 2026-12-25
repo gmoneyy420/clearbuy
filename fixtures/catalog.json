@@ -1,0 +1,694 @@
+{
+  "entries": [
+    {
+      "id": "wavebuds-8-lite",
+      "match_urls": [
+        "shop.example.com/dp/b08wavelite",
+        "shop.example.com/products/soundpeak-wavebuds-8-lite"
+      ],
+      "match_names": [
+        "SoundPeak WaveBuds 8 Lite",
+        "WaveBuds 8 Lite",
+        "B08WAVELITE"
+      ],
+      "retail_page": {
+        "url": "https://shop.example.com/dp/B08WAVELITE?tag=leak-20&utm_source=fixture",
+        "title": "SoundPeak WaveBuds 8 Lite Wireless Earbuds - Midnight Black",
+        "brand": "SoundPeak",
+        "model": "WaveBuds 8 Lite",
+        "sku": "SP-WB8L-BLK",
+        "variant_name": "8 Lite",
+        "attributes": {
+          "color": "Midnight Black",
+          "size": "Standard"
+        },
+        "observed_price": 80,
+        "currency": "USD",
+        "observed_at": "2026-12-25T16:00:00.000Z",
+        "list_price": 100,
+        "list_price_kind": "msrp",
+        "list_price_source_url": "https://shop.example.com/dp/B08WAVELITE?ref=msrp_leak"
+      },
+      "sources": [
+        {
+          "source_id": "wb8l-r1",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wb8l01/soundpeak_wavebuds_8_lite_six_months_in/?utm_source=share",
+          "title": "SoundPeak WaveBuds 8 Lite six months in",
+          "text": "The SoundPeak WaveBuds 8 Lite are comfortable for four-hour flights and the battery life is solid. Fit stays secure during walks and audio stays crisp.",
+          "published_at": "2026-11-18T14:20:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-r2",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wb8l02/wavebuds_8_lite_daily_commute_notes/",
+          "title": "WaveBuds 8 Lite daily commute notes",
+          "text": "Bought the WaveBuds 8 Lite with my own money. Great call clarity in quiet rooms, though the charging case hinge feels a bit flimsy after two months.",
+          "published_at": "2026-10-05T09:10:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-r3",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wb8l03/wavebuds_8_lite_anc_check/",
+          "title": "WaveBuds 8 Lite ANC check",
+          "text": "For the price, the WaveBuds 8 Lite offer reliable multipoint pairing and clear mids. Noise cancellation handles subway hum well.",
+          "published_at": "2026-09-12T18:45:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-r4",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wb8l04/wavebuds_8_lite_mic_issue/",
+          "title": "WaveBuds 8 Lite wind noise complaint",
+          "text": "The WaveBuds 8 Lite microphone picks up heavy wind noise outdoors and Bluetooth disconnects occasionally when crossing busy intersections.",
+          "published_at": "2026-08-22T11:30:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "negative"
+        },
+        {
+          "source_id": "wb8l-r5",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/budgetaudiophile/comments/wb8l05/wavebuds_8_lite_impressions/",
+          "title": "WaveBuds 8 Lite honest impressions",
+          "text": "Really impressed by the WaveBuds 8 Lite tuning right out of the box. Vocals are clean and the companion app is lightweight.",
+          "published_at": "2026-07-04T15:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/budgetaudiophile",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-y1",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lVid01",
+          "title": "SoundPeak WaveBuds 8 Lite Independent Measurement Review",
+          "text": "Measured the retail SoundPeak WaveBuds 8 Lite unit we bought locally. Strong treble balance and dependable battery life across three weeks.",
+          "published_at": "2026-06-19T12:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "AudioBench Reviews",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-y2",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lVid02",
+          "title": "WaveBuds 8 Lite 90-Day Durability Update",
+          "text": "After 90 days of gym use, the WaveBuds 8 Lite still hold a full charge and remain comfortable during long runs.",
+          "published_at": "2026-04-10T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "AudioBench Reviews",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-r6",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wb8l06/wavebuds_8_lite_case_drain/",
+          "title": "WaveBuds 8 Lite standby case drain",
+          "text": "My WaveBuds 8 Lite case drains about 8 percent per week sitting idle on my desk, which is disappointing compared to older sets.",
+          "published_at": "2026-02-14T20:15:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "negative"
+        },
+        {
+          "source_id": "wb8l-r7",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wb8l07/wavebuds_8_lite_boundary_date/",
+          "title": "WaveBuds 8 Lite first week boundary check",
+          "text": "Picked up the WaveBuds 8 Lite on holiday sale. Good comfort and smooth Bluetooth handoff between phone and laptop.",
+          "published_at": "2025-12-25T08:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sib-6lite",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wb6l01/wavebuds_6_lite_review/",
+          "title": "SoundPeak WaveBuds 6 Lite long-term thoughts",
+          "text": "The SoundPeak WaveBuds 6 Lite lasted me two years before the left bud died.",
+          "published_at": "2026-09-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sib-8pro",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8proVid",
+          "title": "SoundPeak WaveBuds 8 Pro Full Review",
+          "text": "The SoundPeak WaveBuds 8 Pro adds wireless charging and stronger ANC than the Lite tier.",
+          "published_at": "2026-10-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "TechDial",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-unclear",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wbunclear/soundpeak_wavebuds_thoughts/",
+          "title": "SoundPeak WaveBuds quick thoughts",
+          "text": "Just got a pair of SoundPeak WaveBuds and they sound fine for podcasts.",
+          "published_at": "2026-07-15T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "neutral"
+        },
+        {
+          "source_id": "wb8l-old-boundary",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wbold1/wavebuds_8_lite_early_unit/",
+          "title": "WaveBuds 8 Lite early unit review",
+          "text": "Early WaveBuds 8 Lite firmware had great bass.",
+          "published_at": "2025-12-24T23:59:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-old-2023",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wbold2/wavebuds_8_lite_old_post/",
+          "title": "WaveBuds 8 Lite archive post",
+          "text": "Old praise for WaveBuds 8 Lite from 2023.",
+          "published_at": "2023-05-01T12:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-undated",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lUndated",
+          "title": "WaveBuds 8 Lite undated clip",
+          "text": "WaveBuds 8 Lite sound test with no publish timestamp.",
+          "published_at": null,
+          "date_precision": "unknown",
+          "community_or_channel": "ClipVault",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sp01",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lSp01",
+          "title": "WaveBuds 8 Lite Hands-On #sponsored",
+          "text": "Paid partnership with SoundPeak. Testing the WaveBuds 8 Lite today! #ad",
+          "published_at": "2026-11-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "GadgetHype",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sp02",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lSp02&tag=leak-20&utm_source=yt",
+          "title": "WaveBuds 8 Lite Unboxing",
+          "text": "Check out the WaveBuds 8 Lite here: https://shop.example.com/dp/B08WAVELITE?tag=creator-20 great sound!",
+          "published_at": "2026-10-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "DealDesk",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sp03",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wbsp03/wavebuds_8_lite_review_sample/",
+          "title": "WaveBuds 8 Lite impressions",
+          "text": "Full disclosure: the WaveBuds 8 Lite were sent free by the brand for review. Sound is clean.",
+          "published_at": "2026-09-25T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sp04",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lSp04",
+          "title": "WaveBuds 8 Lite Travel Test",
+          "text": "Testing the WaveBuds 8 Lite on a train ride.",
+          "published_at": "2026-09-10T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "CommuteTech",
+          "paid_promotion": true,
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sp05",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lSp05",
+          "title": "WaveBuds 8 Lite Setup Guide",
+          "text": "Love the WaveBuds 8 Lite fit! Use my code WAVE15 for 15% off at checkout.",
+          "published_at": "2026-08-10T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "AlexAudio",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-sp06",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8lSp06",
+          "title": "Introducing WaveBuds 8 Lite",
+          "text": "Meet the new WaveBuds 8 Lite with improved battery life.",
+          "published_at": "2026-08-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "SoundPeak Official",
+          "is_brand_official": true,
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8l-redirect-drop",
+          "platform": "youtube",
+          "url": "https://amzn.to/fakeRedirect123",
+          "title": "WaveBuds 8 Lite Redirect Link",
+          "text": "Redirector link that must never be emitted.",
+          "published_at": "2026-11-02T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "BadLinks",
+          "sentiment_hint": "positive"
+        }
+      ]
+    },
+    {
+      "id": "wavebuds-8-pro",
+      "match_urls": [
+        "shop.example.com/dp/b08wavepro"
+      ],
+      "match_names": [
+        "SoundPeak WaveBuds 8 Pro",
+        "WaveBuds 8 Pro",
+        "B08WAVEPRO"
+      ],
+      "retail_page": {
+        "url": "https://shop.example.com/dp/B08WAVEPRO",
+        "title": "SoundPeak WaveBuds 8 Pro",
+        "brand": "SoundPeak",
+        "model": "WaveBuds 8 Pro",
+        "sku": "SP-WB8P-SLV",
+        "variant_name": "8 Pro",
+        "attributes": {
+          "color": "Silver"
+        },
+        "observed_price": 110,
+        "currency": "USD",
+        "observed_at": "2026-12-25T16:00:00.000Z",
+        "list_price": 100,
+        "list_price_kind": "msrp",
+        "list_price_source_url": "https://shop.example.com/dp/B08WAVEPRO"
+      },
+      "sources": [
+        {
+          "source_id": "wb8p-1",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wb8p1/wavebuds_8_pro_review/",
+          "title": "SoundPeak WaveBuds 8 Pro review",
+          "text": "The SoundPeak WaveBuds 8 Pro has excellent noise cancellation and comfortable tips.",
+          "published_at": "2026-11-10T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8p-2",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wb8p2/wavebuds_8_pro_notes/",
+          "title": "WaveBuds 8 Pro notes",
+          "text": "SoundPeak WaveBuds 8 Pro battery is solid and pairing is fast.",
+          "published_at": "2026-10-12T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8p-3",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/headphones/comments/wb8p3/wavebuds_8_pro_commute/",
+          "title": "WaveBuds 8 Pro commute test",
+          "text": "Used the WaveBuds 8 Pro on flights and the ANC is strong and reliable.",
+          "published_at": "2026-09-15T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/headphones",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8p-4",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wb8pVid4",
+          "title": "WaveBuds 8 Pro Sound Check",
+          "text": "WaveBuds 8 Pro delivers crisp vocals and sturdy build quality.",
+          "published_at": "2026-08-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "AudioBench Reviews",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "wb8p-5",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/earbuds/comments/wb8p5/wavebuds_8_pro_fit/",
+          "title": "WaveBuds 8 Pro ear tips",
+          "text": "WaveBuds 8 Pro fit feels slightly bulky for small ears, though sound is good.",
+          "published_at": "2026-07-02T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/earbuds",
+          "sentiment_hint": "mixed"
+        }
+      ]
+    },
+    {
+      "id": "brewmini-near-list",
+      "match_urls": [
+        "shop.example.com/p/brewmini97"
+      ],
+      "match_names": [
+        "AeroCup BrewMini",
+        "BrewMini"
+      ],
+      "retail_page": {
+        "url": "https://shop.example.com/p/BREWMINI97",
+        "title": "AeroCup BrewMini Coffee Maker",
+        "brand": "AeroCup",
+        "model": "BrewMini",
+        "sku": "AC-BM-01",
+        "variant_name": null,
+        "attributes": {
+          "color": "Matte Black"
+        },
+        "observed_price": 97,
+        "currency": "USD",
+        "observed_at": "2026-12-25T16:00:00.000Z",
+        "list_price": 100,
+        "list_price_kind": "list",
+        "list_price_source_url": "https://shop.example.com/p/BREWMINI97"
+      },
+      "sources": [
+        {
+          "source_id": "bm-1",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/coffee/comments/bm01/aerocup_brewmini/",
+          "title": "AeroCup BrewMini 3-month review",
+          "text": "The AeroCup BrewMini heats fast and brews a clean cup every morning.",
+          "published_at": "2026-11-12T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/coffee",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "bm-2",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/espresso/comments/bm02/brewmini_travel/",
+          "title": "AeroCup BrewMini for small kitchens",
+          "text": "AeroCup BrewMini saves counter space and feels sturdy.",
+          "published_at": "2026-10-14T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/espresso",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "bm-3",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/coffee/comments/bm03/brewmini_temp/",
+          "title": "BrewMini temperature consistency",
+          "text": "AeroCup BrewMini temperature stays steady and easy to clean.",
+          "published_at": "2026-09-05T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/coffee",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "bm-4",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bmVid04",
+          "title": "AeroCup BrewMini Honest Test",
+          "text": "AeroCup BrewMini water reservoir is small, so refilling is frequent, but brew taste is great.",
+          "published_at": "2026-08-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "KitchenLab",
+          "sentiment_hint": "mixed"
+        },
+        {
+          "source_id": "bm-5",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/coffee/comments/bm05/brewmini_drip/",
+          "title": "BrewMini carafe drip issue",
+          "text": "AeroCup BrewMini carafe drips a little if you pour too fast.",
+          "published_at": "2026-06-18T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/coffee",
+          "sentiment_hint": "negative"
+        }
+      ]
+    },
+    {
+      "id": "kettle-ambiguous",
+      "match_urls": [
+        "shop.example.com/p/pourpro"
+      ],
+      "match_names": [
+        "Kettler PourPro",
+        "PourPro"
+      ],
+      "retail_page": null,
+      "sources": [
+        {
+          "source_id": "pp-1",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/coffee/comments/pp01/kettler_pourpro_mini/",
+          "title": "Kettler PourPro Mini review",
+          "text": "The Kettler PourPro Mini boils fast for single pour-overs.",
+          "published_at": "2026-10-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/coffee",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "pp-2",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/tea/comments/pp02/kettler_pourpro_max/",
+          "title": "Kettler PourPro Max impressions",
+          "text": "The Kettler PourPro Max holds enough water for a full teapot.",
+          "published_at": "2026-09-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/tea",
+          "sentiment_hint": "positive"
+        }
+      ]
+    },
+    {
+      "id": "thin-gadget",
+      "match_urls": [
+        "shop.example.com/p/glowlamp-mini"
+      ],
+      "match_names": [
+        "GlowLamp Mini"
+      ],
+      "retail_page": null,
+      "sources": [
+        {
+          "source_id": "gl-1",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/gl01/glowlamp_mini/",
+          "title": "GlowLamp Mini quick review",
+          "text": "GlowLamp Mini has pleasant warm light and takes almost no desk space.",
+          "published_at": "2026-11-01T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "gl-2",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/lighting/comments/gl02/glowlamp_mini/",
+          "title": "GlowLamp Mini dimmer check",
+          "text": "GlowLamp Mini dimmer is smooth with no buzzing.",
+          "published_at": "2026-10-05T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/lighting",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "gl-3",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=glVid03",
+          "title": "GlowLamp Mini Desk Tour",
+          "text": "GlowLamp Mini cord is a bit short, otherwise solid.",
+          "published_at": "2026-08-12T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "MinimalDesk",
+          "sentiment_hint": "positive"
+        }
+      ]
+    },
+    {
+      "id": "single-community-gadget",
+      "match_urls": [
+        "shop.example.com/p/deskfan-solo"
+      ],
+      "match_names": [
+        "DeskFan Solo"
+      ],
+      "retail_page": null,
+      "sources": [
+        {
+          "source_id": "df-1",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/df01/deskfan_solo_1/",
+          "title": "DeskFan Solo review 1",
+          "text": "DeskFan Solo is very quiet on low speed.",
+          "published_at": "2026-11-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "df-2",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/df02/deskfan_solo_2/",
+          "title": "DeskFan Solo review 2",
+          "text": "DeskFan Solo airflow is great for summer workdays.",
+          "published_at": "2026-10-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "df-3",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/df03/deskfan_solo_3/",
+          "title": "DeskFan Solo review 3",
+          "text": "DeskFan Solo USB-C cable is sturdy and reliable.",
+          "published_at": "2026-09-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "df-4",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/df04/deskfan_solo_4/",
+          "title": "DeskFan Solo review 4",
+          "text": "DeskFan Solo stays cool and smooth all afternoon.",
+          "published_at": "2026-08-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "df-5",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/df05/deskfan_solo_5/",
+          "title": "DeskFan Solo review 5",
+          "text": "DeskFan Solo tilt hinge holds its angle well.",
+          "published_at": "2026-07-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "df-6",
+          "platform": "reddit",
+          "url": "https://www.reddit.com/r/desksetup/comments/df06/deskfan_solo_6/",
+          "title": "DeskFan Solo review 6",
+          "text": "DeskFan Solo is a solid little fan for the price.",
+          "published_at": "2026-06-20T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "r/desksetup",
+          "sentiment_hint": "positive"
+        }
+      ]
+    },
+    {
+      "id": "reddit-blocked",
+      "match_urls": [
+        "shop.example.com/p/quietvac-s2"
+      ],
+      "match_names": [
+        "QuietVac S2"
+      ],
+      "retail_page": null,
+      "reddit_status": "blocked",
+      "reddit_note": "Reddit returned HTTP 429 in fixture scenario.",
+      "sources": [
+        {
+          "source_id": "qv-1",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qvVid01",
+          "title": "QuietVac S2 Suction Test",
+          "text": "QuietVac S2 picks up pet hair well on hardwood floors.",
+          "published_at": "2026-11-05T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "CleanHome Lab",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "qv-2",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qvVid02",
+          "title": "QuietVac S2 Noise Measurement",
+          "text": "QuietVac S2 is noticeably quieter than older cordless sticks.",
+          "published_at": "2026-10-08T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "HomeBench",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "qv-3",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qvVid03",
+          "title": "QuietVac S2 60-Day Check",
+          "text": "QuietVac S2 dust bin latch is reliable and easy to empty.",
+          "published_at": "2026-09-10T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "CleanHome Lab",
+          "sentiment_hint": "positive"
+        },
+        {
+          "source_id": "qv-4",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qvVid04",
+          "title": "QuietVac S2 Battery Runtime",
+          "text": "QuietVac S2 turbo mode battery drains quickly on thick rugs.",
+          "published_at": "2026-08-12T10:00:00.000Z",
+          "date_precision": "day",
+          "community_or_channel": "HomeBench",
+          "sentiment_hint": "negative"
+        }
+      ]
+    },
+    {
+      "id": "all-down",
+      "match_urls": [
+        "down.example.com/p/ghost99"
+      ],
+      "match_names": [
+        "GhostBrand Down99"
+      ],
+      "retail_page": null,
+      "retail_status": "error",
+      "reddit_status": "blocked",
+      "reddit_note": "Reddit unavailable.",
+      "youtube_status": "error",
+      "youtube_note": "YouTube unavailable.",
+      "sources": []
+    },
+    {
+      "id": "retail-blocked",
+      "match_urls": [
+        "blocked.example.com/products/soundpeak-wavebuds-8-lite/sp884422"
+      ],
+      "match_names": [
+        "SP884422"
+      ],
+      "retail_page": null,
+      "retail_status": "blocked",
+      "retail_note": "Retail page returned HTTP 403; fell back to URL metadata without retrying.",
+      "sources": []
+    }
+  ]
+}
